@@ -1,5 +1,4 @@
-let score = "33abc"
+let score = 33
 console.log(typeof score)
-let valueInnumber = score
+let valueInnumber = Number(score)
 console.log(typeof valueInnumber);
-console.log(valueInnumber)
